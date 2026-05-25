@@ -1,0 +1,184 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: "Poppins", sans-serif;
+
+    background: #f5f7fb;
+}
+
+.auth-wrapper {
+    height: 100vh;
+
+    display: flex;
+
+    overflow: hidden;
+}
+
+/* LEFT */
+
+.auth-left {
+    width: 50%;
+
+    background: linear-gradient(135deg, #1e88e5, #42a5f5);
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.auth-left::before {
+    content: "";
+
+    width: 350px;
+    height: 350px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    top: -100px;
+    right: -100px;
+}
+
+.auth-content {
+    position: relative;
+    z-index: 2;
+}
+
+.auth-content h1 {
+    font-size: 44px;
+}
+
+.auth-content p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* RIGHT */
+
+.auth-right {
+    width: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 500px;
+
+    background: white;
+
+    border-radius: 35px;
+
+    padding: 35px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* TOGGLE */
+
+.toggle-box {
+    background: #f5f7fb;
+
+    border-radius: 50px;
+
+    padding: 6px;
+
+    display: flex;
+}
+
+.toggle-btn {
+    flex: 1;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 50px;
+
+    background: transparent;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.toggle-btn.active {
+    background: #1e88e5;
+    color: white;
+}
+
+/* FORM */
+
+.form-custom {
+    height: 55px;
+
+    border-radius: 16px;
+}
+
+.form-custom:focus {
+    box-shadow: none;
+    border-color: #1e88e5;
+}
+
+/* FLOATING */
+
+.floating-logo {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 991px) {
+    .auth-wrapper {
+        flex-direction: column;
+    }
+
+    .auth-left,
+    .auth-right {
+        width: 100%;
+    }
+
+    .auth-left {
+        min-height: 300px;
+
+        text-align: center;
+    }
+
+    .auth-content h1 {
+        font-size: 40px;
+    }
+}
+
+body {
+    overflow: hidden;
+}

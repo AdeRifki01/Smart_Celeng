@@ -1,0 +1,25 @@
+/* ALL CARDS */
+.card-custom {
+    border: none;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+}
+
+.card-hover{
+    transition: 0.3s;
+}
+
+.card-hover:hover{
+    transform: translateY(-8px);
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+}
