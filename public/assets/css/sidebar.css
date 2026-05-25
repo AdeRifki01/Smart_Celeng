@@ -2,12 +2,32 @@
 .sidebar {
     width: 260px;
     height: 100vh;
-    background: #1e88e5;
+    background: #023047;
     position: fixed;
     left: 0;
     top: 0;
     padding: 20px;
-    border-radius: 0 25px 25px 0;
+    border-radius: 0 30px 30px 0;
+    transition: all 0.3s ease;
+    overflow-x: hidden;
+    z-index: 1000;
+}
+
+.sidebar.collapsed {
+    width: 90px;
+    padding: 20px 10px;
+}
+
+.sidebar.collapsed .sidebar-logo-full {
+    display: none !important;
+}
+
+.sidebar.collapsed .sidebar-logo-icon {
+    display: block !important;
+}
+
+.sidebar.collapsed .menu-text {
+    display: none;
 }
 
 .sidebar .menu a {
@@ -16,22 +36,26 @@
     gap: 12px;
     padding: 14px 18px;
     text-decoration: none;
-    color: white;
-    border-radius: 14px;
+    color: #e0fbfc;
+    border-radius: 16px;
     margin-bottom: 10px;
     transition: 0.3s;
+    white-space: nowrap;
+}
+
+.sidebar.collapsed .menu a {
+    justify-content: center;
+    padding: 14px;
 }
 
 .sidebar .menu a:hover {
-    background: white;
-    color: #1e88e5;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffb703;
 }
 
 .sidebar .menu a.active {
-    background: white;
-    color: #1e88e5;
-    font-weight: 600;
+    background: #fb8500;
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(251, 133, 0, 0.3);
 }
-/* MENU */
-/* ACTIVE MENU */
-/* HOVER MENU */

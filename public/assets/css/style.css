@@ -1,8 +1,16 @@
 /* GLOBAL */
 /* BODY */
 body {
-    font-family: "Poppins", sans-serif;
-    background: #f5f7fb;
+    font-family: "Nunito", sans-serif;
+    background: #f8fbff;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Fredoka One", cursive, "Nunito", sans-serif;
 }
 /* COLOR PALETTE */
 /* RESET SEDERHANA */

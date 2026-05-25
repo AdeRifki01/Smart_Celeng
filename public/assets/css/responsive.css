@@ -1,19 +1,5 @@
 /* MEDIA QUERY */
-/* MOBILE */
-/* @media (max-width: 768px) {
-    .sidebar {
-        transform: translateX(-100%);
-    }
-
-    .sidebar.active {
-        transform: translateX(0);
-    }
-
-    .main-content {
-        margin-left: 0;
-    }
-} */
-/* TABLET */
+/* TABLET & MOBILE */
 @media (max-width: 991px) {
     .sidebar {
         left: -280px;
@@ -26,8 +12,17 @@
     }
 
     .main-content {
-        margin-left: 0;
+        margin-left: 0 !important;
         padding: 20px;
     }
 }
+
 /* DESKTOP */
+@media (min-width: 992px) {
+    .main-content {
+        transition: margin-left 0.3s ease;
+    }
+    .main-content.expanded {
+        margin-left: 90px !important;
+    }
+}
