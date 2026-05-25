@@ -6,15 +6,15 @@
         </button>
 
         <div class="d-flex align-items-center gap-3">
-            <div class="profile-icon bg-info-subtle text-info rounded-circle d-none d-md-flex align-items-center justify-content-center shadow-sm" style="width: 50px; height: 50px; font-size: 28px;">
+            <!-- <div class="profile-icon bg-info-subtle text-info rounded-circle d-none d-md-flex align-items-center justify-content-center shadow-sm" style="width: 50px; height: 50px; font-size: 28px;">
                 🚀
-            </div>
+            </div> -->
             <div>
                 <h4 class="fw-bold mb-1 text-primary" style="font-family: 'Nunito', sans-serif;">
-                    Halo Pahlawan Cilik & Ayah/Bunda! 👋✨
+                    Halo Pahlawan Cilik & Ayah/Bunda! 🌟
                 </h4>
                 <small class="text-secondary fw-semibold">
-                    Ayo semangat menabung hari ini untuk meraih mimpimu! 🌟
+                    Ayo semangat menabung hari ini untuk meraih mimpimu! 
                 </small>
             </div>
         </div>

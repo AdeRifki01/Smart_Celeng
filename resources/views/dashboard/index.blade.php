@@ -14,10 +14,10 @@
             </span>
             <h1 class="hero-title-dashboard">
                 Halo Pahlawan Cilik 👋<br>
-                Yuk, kumpulkan koinmu hari ini!
+                Menabung Lagi Yuk!
             </h1>
             <p class="hero-description">
-                Pantau terus celenganmu secara realtime dan wujudkan barang impianmu segera! ✨
+                Pantau terus celenganmu secara realtime dan wujudkan barang impianmu segera!
             </p>
             <div class="d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start">
                 <button class="btn btn-light btn-lg rounded-pill px-4">
@@ -49,7 +49,7 @@
                     Tambah Target
                 </h6>
                 <small class="text-muted">
-                    Buat target tabungan baru
+                    Buat Target Baru
                 </small>
             </div>
         </div>
@@ -65,7 +65,7 @@
                     Lihat Statistik
                 </h6>
                 <small class="text-muted">
-                    Pantau perkembangan tabungan
+                    Rekap Perkembangan
                 </small>
             </div>
         </div>
@@ -81,13 +81,14 @@
                     Riwayat Petualangan
                 </h6>
                 <small class="text-muted">
-                    Lihat uang masuk & keluar
+                    Riwayat Tabungan
                 </small>
             </div>
         </div>
     </div>
 </div>
 
+<!-- Stats -->
 <div class="row">
     <!-- Total Tabungan -->
     <div class="col-md-4 mb-4">
@@ -111,7 +112,7 @@
         <div class="card card-custom p-4 card-hover">
             <div class="d-flex justify-content-between align-items-center">
                 <div>
-                    <h6>Target Menabung</h6>
+                    <h6>Persentase Tabungan</h6>
                     <h2 class="fw-bold text-success">
                         70%
                     </h2>
@@ -121,10 +122,10 @@
                 </div>
             </div>
 
-            <div class="progress mt-3" style="height: 10px; border-radius: 20px;">
+            <!-- <div class="progress mt-3" style="height: 10px; border-radius: 20px;">
                 <div class="progress-bar bg-success" style="width:70%">
                 </div>
-            </div>
+            </div> -->
         </div>
     </div>
 

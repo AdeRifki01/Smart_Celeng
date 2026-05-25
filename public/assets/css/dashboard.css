@@ -4,7 +4,7 @@ body {
 
 /* LAYOUT DASHBOARD */
 .main-content {
-    margin-left: 280px;
+    margin-left: 250px;
     padding: 30px;
     transition: margin-left 0.3s ease;
 }
